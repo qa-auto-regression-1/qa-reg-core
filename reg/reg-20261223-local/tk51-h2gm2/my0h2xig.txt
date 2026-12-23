@@ -1,0 +1,3 @@
+REG TK51 ai 3
+
+[CodeROI-AI | AITime=30m | AIElapsedTime=30m | HumanTime=10m | AITimeBasis=agentMeasured | Platform=Anthropic | Prompter=cr-reg-nobody-reg-20261223-local | TicketType=Feature | TicketTypeConfidence=87 | ProjectAssociation=52c1f379-5796-46d6-80c7-46804d540635 | ProjectAssociationName=REG Core | ProjectAssociationConfidence=82 | AgentCount=1 | RuleVersion=2026.06-ai-rules | Interface=ClaudeCode | Model=ClaudeOpus4.7 | SessionID=sess_cxywjylmo8]
