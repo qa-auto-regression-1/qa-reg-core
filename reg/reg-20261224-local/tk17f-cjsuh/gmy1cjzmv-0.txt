@@ -1,0 +1,1 @@
+REG TK17 fast c2 [5m]
