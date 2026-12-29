@@ -1,0 +1,1 @@
+REG TK19 bulk 6 [6m]
